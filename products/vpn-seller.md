@@ -16,3 +16,6 @@
 مخزن کد **خصوصی** است و فقط برای دارندگان لایسنس / تیم محصول در دسترس قرار می‌گیرد.
 
 کد توسعه: GitHub Org `seyedtelbot` · ریلیز: GitLab (group هم‌تراز)
+
+## Contact
+Telegram: [t.me/seyedalderson](https://t.me/seyedalderson) · LinkedIn: [seyedalderson](https://www.linkedin.com/in/seyedalderson)
