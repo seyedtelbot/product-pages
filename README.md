@@ -1,37 +1,47 @@
+<div align="center">
+
 # TelBot Studio — Product Pages
 
-معرفی عمومی محصولات لایسنسی ربات تلگرام.  
-**سورس‌کد در این مخزن نیست**؛ فقط صفحهٔ معرفی.
+### Public introductions for licensed Telegram bot products
+
+Source code is **not** in this repository — marketing pages only.
+
+[Telegram](https://t.me/seyedalderson) · [Instagram](https://www.instagram.com/seyedalderson) · [LinkedIn](https://www.linkedin.com/in/seyedalderson)
+
+</div>
 
 ---
 
-## محصولات
+## Products
 
 ### 1. VPN Seller
-ربات فروش و مدیریت سرویس VPN برای فروشندگان — با لایسنس تجاری.
 
-- فروش پلن، کیف پول، درگاه پرداخت
-- پنل ادمین و ربات کاربر
-- مناسب فروشندگان VPN که می‌خواهند بدون توسعه از صفر، محصول آماده داشته باشند
+Commercial Telegram bot for **VPN sales and service management** — sold under license.
 
-→ جزئیات: [`products/vpn-seller.md`](./products/vpn-seller.md)
+- Plan sales, wallet, and payment gateway flows
+- Admin panel and user-facing bot
+- Built for VPN resellers who want a ready product without building from scratch
+- Designed to connect to **multiple VPN management panels / protocols** (not locked to a single vendor)
+
+→ Details: [`products/vpn-seller.md`](./products/vpn-seller.md)
 
 ### 2. Tattoo Scheduler
-ربات نوبت‌دهی برای استودیو / سالن تتو.
 
-- رزرو نوبت، مدیریت زمان‌بندی، ارتباط با مشتری
-- مناسب کسب‌وکارهای تتو که کانال تلگرام را کانال اصلی ارتباط می‌دانند
+Telegram booking bot for **tattoo studios / shops**.
 
-→ جزئیات: [`products/tattoo-scheduler.md`](./products/tattoo-scheduler.md)
+- Appointment booking, scheduling, and client communication
+- Built for studios that already treat Telegram as their primary channel
+
+→ Details: [`products/tattoo-scheduler.md`](./products/tattoo-scheduler.md)
 
 ---
 
-## لایسنس و تماس
+## License & contact
 
-برای دریافت لایسنس یا دمو از راه‌های زیر پیام بدهید:
+For licensing or a demo, reach out:
 
-- تلگرام: [t.me/seyedalderson](https://t.me/seyedalderson)
-- اینستاگرام: [instagram.com/seyedalderson](https://www.instagram.com/seyedalderson)
-- لینکدین: [linkedin.com/in/seyedalderson](https://www.linkedin.com/in/seyedalderson)
+- Telegram: [t.me/seyedalderson](https://t.me/seyedalderson)
+- Instagram: [instagram.com/seyedalderson](https://www.instagram.com/seyedalderson)
+- LinkedIn: [linkedin.com/in/seyedalderson](https://www.linkedin.com/in/seyedalderson)
 
-> پروژه‌های شخصی مالک در این سازمان نیستند و جدا نگه داشته می‌شوند.
+Personal lab projects are **not** in this org — see [`Seyed-Lab-Repo`](https://github.com/Seyed-Lab-Repo).
