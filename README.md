@@ -28,6 +28,10 @@
 
 ## لایسنس و تماس
 
-برای دریافت لایسنس یا دمو، از طریق پروفایل مالک سازمان یا کانال اعلام‌شده در همان پروفایل اقدام کنید.
+برای دریافت لایسنس یا دمو از راه‌های زیر پیام بدهید:
 
-> پروژه‌های شخصی مالک (مثل ردپنهان) در این سازمان نیستند و جدا نگه داشته می‌شوند.
+- تلگرام: [t.me/seyedalderson](https://t.me/seyedalderson)
+- اینستاگرام: [instagram.com/seyedalderson](https://www.instagram.com/seyedalderson)
+- لینکدین: [linkedin.com/in/seyedalderson](https://www.linkedin.com/in/seyedalderson)
+
+> پروژه‌های شخصی مالک در این سازمان نیستند و جدا نگه داشته می‌شوند.
